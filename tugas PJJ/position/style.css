@@ -1,0 +1,40 @@
+.a{
+    position: relative;
+    background: rebeccapurple;
+    padding: 2rem;
+    margin: 3rem;
+    right: 2rem;
+}
+.b{
+    position: absolute;
+    background: red;
+    padding: 2rem;
+    margin: 3rem;
+    right: 2rem;
+    
+}
+.c{
+    left: 2rem;
+    position: fixed;
+    background: aqua;
+    padding: 2rem;
+    margin: 3rem;
+    
+}
+.d{
+    right: 2rem;
+    position: static;
+    padding: 2rem;
+    background: bisque;
+    margin: 3rem;
+    
+}
+.e{
+    padding: 2rem;
+    margin: 3rem;
+    position: sticky;
+    background: palevioletred;
+}
+body{
+    height: 100rem;
+}

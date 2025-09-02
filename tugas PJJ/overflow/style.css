@@ -1,0 +1,15 @@
+.a{
+ overflow:auto;
+
+ height: 4rem;
+}
+.b{
+ overflow:scroll;
+margin: 2rem;
+ height: 4rem;
+}
+.c{
+ overflow:hidden;
+
+ height: 4rem;
+}
